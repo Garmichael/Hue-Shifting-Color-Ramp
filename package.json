@@ -1,0 +1,9 @@
+{
+  "name": "hue-shifted-ramp",
+  "displayName": "Hue Shifted Color Ramp",
+  "version": "1.0.3",
+  "categories": ["Scripts"],
+  "contributes": {
+    "scripts": [{ "path": "./HueShiftedRamp.lua" }]
+  }
+}
